@@ -18,7 +18,7 @@ export const projects = [
     fallback: "https://framerusercontent.com/images/placeholder.png",
     tech: [
       "MERN",
-      "React",
+      "React",  
       "Node.js",
       "MongoDB",
       "Tailwind",
@@ -51,7 +51,6 @@ export const projects = [
   {
     id: "devplex",
     title: "Devplex",
-    image: "/assets/hero-img.png",
     liveLink: "https://devplex.in",
     image: "/assets/projects/devplex.png",
     additionalImages: [
@@ -259,108 +258,166 @@ export const projects = [
   },
 ];
 
+
 export const heroData = {
-  firstName: "YASH",
-  lastName: "TUPKAR",
+  firstName: "Jatin",
+  lastName: "ahirwar",
   role: "Hey,👋 I'm a Full Stack Developer",
   subtitle: "Software Developer ⚡ MERN Stack",
-  description: "A passionate MERN stack developer dedicated to building scalable web applications. Currently open to work and ready to craft innovative digital experiences.",
+  description:
+    "A passionate MERN stack developer dedicated to building scalable web applications. Currently open to work and ready to craft innovative digital experiences.",
+
   socials: [
-    { label: 'Instagram', icon: 'skill-icons:instagram.svg', url: 'https://www.instagram.com/_yash_tupkar_/?hl=en', size: 22 },
-    { label: 'LinkedIn', icon: 'logos:linkedin-icon.svg', url: 'https://www.linkedin.com/in/yash-tupkar/', size: 22 },
-    { label: 'GitHub', icon: 'mdi:github.svg?color=white', url: 'https://github.com/yashtupkar', size: 26 },
-    { label: 'WhatsApp', icon: 'logos:whatsapp-icon.svg', url: 'https://wa.me/917898297769', size: 22 },
-    { label: 'Email', icon: 'logos:google-gmail.svg', url: 'mailto:yashtupkar6@gmail.com', size: 22 },
-  ]
+    {
+      label: "LinkedIn",
+      icon: "logos:linkedin-icon",
+      url: "https://www.linkedin.com/in/jatin-ahirwar-16264820b/",
+      size: 22,
+    },
+    {
+      label: "GitHub",
+      icon: "mdi:github",
+      url: "https://github.com/Jatin-Ahirwar",
+      size: 26,
+    },
+    {
+      label: "WhatsApp",
+      icon: "logos:whatsapp-icon",
+      url: "https://wa.me/916261958928",
+      size: 22,
+    },
+    {
+      label: "Email",
+      icon: "logos:google-gmail",
+      url: "mailto:jatinahirwar1089@gmail.com",
+      size: 22,
+    },
+    {
+      label: "Instagram",
+      icon: "skill-icons:instagram",
+      url: "https://www.instagram.com/jatinnn11_?rpxt=MWViNjk1MHV2aDZleA%3D%3D&utm_source=qr",
+      size: 22,
+    },
+  ],
 };
 
 export const contactData = {
-  email: "yashtupkar6@gmail.com",
-  phone: "+91 7898297769",
+  email: "jatinahirwar1089@gmail.com",
+  phone: "+91 6261958928",
   location: "Bhopal, Madhya Pradesh, India",
-  hireMeLink: "mailto:yashtupkar6@gmail.com"
+  hireMeLink: "mailto:jatinahirwar1089@gmail.com",
 };
 
 export const aboutData = {
   title: "Engineering Excellence.",
-  description: "I thrive on solving real-world problems, turning ideas into clean, maintainable code, and learning through experimentation. You'll find me building side projects, diving into new tech stacks, or simply exploring what's next in the world of web development.",
+  description:
+    "I thrive on solving real-world problems, turning ideas into clean, maintainable code, and learning through experimentation. You'll find me building side projects, diving into new tech stacks, or simply exploring what's next in the world of web development.",
   skillCategories: [
-    { title: "Programming Languages", skills: "C, C++, JavaScript (ES6+),  UI/UX Design" },
-    { title: "Frontend", skills: "ReactJS, React Native, Next.js, Redux, TailwindCSS, HTML5, CSS3" },
-    { title: "Server-Side Technologies", skills: "Node.js, Express.js, SQL, MongoDB, RESTful APIs, Authentication (OAuth/JWT)" },
-    { title: "Tools & Technologies", skills: "Git, GitHub, Agile (Scrum), WebRTC, Payment Gateway , Socket.io, GenAI" },
-    { title: "Cloud & DevOps", skills: "AWS, GCP, Docker, CI/CD (basic)" }
-  ]
+    {
+      title: "Programming Languages",
+      skills: "JavaScript, TypeScript",
+    },
+    {
+      title: "Frontend",
+      skills: "ReactJS, Next.js, Redux, TailwindCSS, Material UI, Ant Design, HTML5, CSS3",
+    },
+    {
+      title: "Server-Side Technologies",
+      skills:
+        "Node.js, Express.js, MongoDB, SQL, PostgreSQL, RESTful APIs, Auth (OAuth/JWT)",
+    },
+    {
+      title: "Tools & Technologies",
+      skills:
+        "Git, GitHub, Agile (Scrum), Payment Gateway , Socket.io, Postman, Swagger, Azure Boards, Jira, Codex, Cursor, Antigravity",
+    },
+    { title: "Cloud & DevOps", skills: "AWS, GCP, Docker, Render, Vercel, CI/CD (basic)" },
+  ],
 };
 
 export const resumeData = {
   about: {
     text: "I am a results-driven Computer Science graduate and passionate full-stack developer specializing in the MERN stack. I thrive on architecting scalable front-end experiences (React) and robust backend solutions (Node.js/Express). Beyond crafting seamless RESTful APIs and optimizing databases, I have hands-on expertise in deploying high-performance applications across cloud environments (AWS/GCP). My approach blends strong problem-solving skills with Agile methodologies, ensuring secure, maintainable code and exceptional digital experiences.",
     info: [
-      { label: "Name", value: "Yash Tupkar" },
+      { label: "Name", value: "Jatin Ahirwar" },
       { label: "Nationality", value: "India" },
-      { label: "Phone", value: "+91 7898297769" },
-      { label: "Email", value: "yashtupkar6@gmail.com" },
+      { label: "Phone", value: "+91 6261958928" },
+      { label: "Email", value: "jatinahirwar1089@gmail.com" },
       { label: "Experience", value: "3+ Years" },
-      { label: "Languages", value: "Hindi, English, Marathi" },
+      { label: "Languages", value: "Hindi, English " },
     ],
   },
-  experience: [
+  experience : [
     {
-      date: "2023 - Present",
-      title: "MERN Stack Developer",
-      company: "Freelance / Open Source",
-      desc: "Developing end-to-end web applications using React, Node.js, and MongoDB. Implementing secure authentication and real-time features.",
+      date: "Dec 2025 - Aug 2026",
+      title: "Full Stack Developer",
+      company: "Raj Group (Bhopal)",
+      highlight: "MERN • React.js • Node.js • PostgraSQL",
+      desc: "Built an ERP & LMS platform managing 1,500+ student records with role-based authentication.",
     },
     {
-      date: "June 2025 - March 2026",
-      title: "Founding Software Developer Intern",
-      company: "Devplex",
-      highlight: "MERN Stack & GenAI",
-      desc: "Developing Devplex An Ai Powered Website Developer",
+      date: "Jun 2024 - Oct 2025",
+      title: "Frontend Developer",
+      company: "PRATHAM SOFTCON PVT LTD (Bhopal)",
+      highlight: "React.js • LMS",
+      desc: "Developed Littera LMS for 5,000+ learners with course management, video playback, and progress tracking.",
     },
-  ],
+    {
+      date: "Sep 2023 - May 2024",
+      title: "Software Developer Intern",
+      company: "NETLINK SOFTWARE PVT LTD (Bhopal)",
+      highlight: "React.js • Data Visualization",
+      desc: "Built interactive BI dashboards with 10+ chart types and optimized rendering performance by 30%.",
+    },
+  ],  
   education: [
     {
-      date: "2022 – 2026",
-      title: "B.Tech in CS Engineering",
-      company: "Sagar Institute of Science Technology and Research, Bhopal",
-      highlight: "CGPA: 7.73/10",
-    },
-    {
-      date: "2021 – 2022",
-      title: "12th Grade (PCM)",
-      company: "Govt. Excellence Higher Secondary School Sausar",
-      highlight: "Percentage: 68.8%",
+      date: "2020 – 2024",
+      title: "B.Tech in Information Technology",
+      company: "Sagar Institute of Research and Technology, Bhopal",
+      highlight: "CGPA: 7.7/10",
     },
     {
       date: "2019 – 2020",
+      title: "12th Grade (PCM)",
+      company: "Brilliant Convent Higher Secondary School, Bhopal",
+      highlight: "Percentage: 60%",
+    },
+    {
+      date: "2017 – 2018",
       title: "10th Grade",
-      company: "Govt. Excellence Higher Secondary School Sausar",
-      highlight: "Percentage: 83.0%",
+      company: "Brilliant Convent Higher Secondary School, Bhopal",
+      highlight: "Percentage: 79%",
     },
   ],
   skills: [
-    { name: "ReactJS", icon: "react/react-original.svg" },
-    { name: "Node.js", icon: "nodejs/nodejs-original.svg" },
     { name: "MongoDB", icon: "mongodb/mongodb-original.svg" },
     { name: "Express", icon: "express/express-original.svg", filter: true },
+    { name: "ReactJS", icon: "react/react-original.svg" },
+    { name: "Node.js", icon: "nodejs/nodejs-original.svg" },
     { name: "JS (ES6+)", icon: "javascript/javascript-original.svg" },
+    { name: "TypeScript", icon: "typescript/typescript-original.svg" },
     { name: "Next.js", icon: "simple-icons:nextdotjs", filter: true },
-    { name: "C++", icon: "cplusplus/cplusplus-original.svg" },
     { name: "Tailwind", icon: "tailwindcss/tailwindcss-original.svg" },
-    { name: "Redux", icon: "redux/redux-original.svg" },
+    { name: "Material UI", icon: "materialui/materialui-original.svg" },
+    { name: "Ant Design", icon: "antdesign/antdesign-original.svg" },
     {
       name: "AWS",
-      icon: "amazonwebservices/amazonwebservices-original-wordmark.svg",
+      icon: "amazonwebservices/amazonwebservices-original.svg",
       filter: true,
     },
     { name: "GCP", icon: "googlecloud/googlecloud-original.svg" },
     { name: "Docker", icon: "docker/docker-original.svg" },
     { name: "GitHub", icon: "github/github-original.svg", filter: true },
-    { name: "SQL", icon: "postgresql/postgresql-original.svg" },
+    { name: "PostgreSQL", icon: "postgresql/postgresql-original.svg" },
+    { name: "Prisma", icon: "prisma/prisma-original.svg" },
+    { name: "Bootstrap", icon: "bootstrap/bootstrap-original.svg" },
+    { name: "Framer Motion", icon: "simple-icons:framer", filter: true },
+    { name: "Socket.IO", icon: "socketio/socketio-original.svg" },
+    { name: "MySQL", icon: "mysql/mysql-original.svg" },
     { name: "Figma", icon: "figma/figma-original.svg" },
   ],
+
   awards: [
     {
       date: "Nov 2025",
@@ -368,7 +425,7 @@ export const resumeData = {
       company: "SISTec Innovation Hackathon 2025",
       desc: "Achieved 1st place among 50+ teams by building an AI-driven solution for real-world problems.",
       linkedInPost: {
-        url: "https://www.linkedin.com/posts/yash-tupkar_hackathon-innovation-techcommunity-activity-7393650632773140480-l1F0?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEaU1lEBHrRsYpI2xLO2vE2WLUVgZQqIzXE",
+        url: "https://www.linkedin.com/posts/Jatin-ahirwar_hackathon-innovation-techcommunity-activity-7393650632773140480-l1F0?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEaU1lEBHrRsYpI2xLO2vE2WLUVgZQqIzXE",
         image: "/assets/awards/hackathon-award.jpg",
         caption: "Proud winner of SISTec Innovation Hackathon 2025 🏆",
         excerpt:
@@ -382,7 +439,7 @@ export const resumeData = {
       highlight: "Innovative Healthcare software",
       desc: "Awarded for excellence in demonstrating a high-performance healthcare management system.",
       linkedInPost: {
-        url: "https://www.linkedin.com/posts/yash-tupkar_teamcodex-nationalscienceday-sistecr-activity-7302927003513417730-sVt-?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEaU1lEBHrRsYpI2xLO2vE2WLUVgZQqIzXE",
+        url: "https://www.linkedin.com/posts/Jatin-ahirwar_teamcodex-nationalscienceday-sistecr-activity-7302927003513417730-sVt-?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEaU1lEBHrRsYpI2xLO2vE2WLUVgZQqIzXE",
         image: "/assets/awards/science-day-award.jpg",
         caption: "Recognized at National Science Day Project Expo 🎖️",
         excerpt:
@@ -390,40 +447,46 @@ export const resumeData = {
       },
     },
   ],
-  resumeUrl: "/assets/resume/resume.pdf",
+  resumeUrl: "/assets/resume/Jatin_ahirwar_mern_resume.pdf",
 };
 
 export const servicesData = [
-  { 
-    title: "Web Development", 
+  {
+    title: "Full Stack Development",
     id: 1,
-    description: "Building fast, scalable web apps with the MERN stack and modern tools."
+    description:
+      "Building scalable web applications using React.js, Node.js, and modern technologies.",
   },
-  { 
-    title: "Website Designing", 
+  {
+    title: "Frontend Development",
     id: 2,
-    description: "Creating modern, eye-catching layouts that balance beauty and usability."
+    description:
+      "Creating responsive and interactive interfaces with React.js and Next.js.",
   },
-  { 
-    title: "UI/UX Development", 
+  {
+    title: "Backend Development",
     id: 3,
-    description: "Crafting intuitive user journeys and pixel-perfect interface components."
+    description:
+      "Developing secure REST APIs and server-side applications using Node.js and Express.js.",
   },
-  { 
-    title: "Mobile App Dev", 
+  {
+    title: "Website Development",
     id: 4,
-    description: "Creating cross-platform mobile apps with React Native and Expo."
+    description:
+      "Developing modern, fast, and responsive websites tailored to business needs.",
   },
-  { 
-    title: "Frontend Development", 
+  {
+    title: "Database Management",
     id: 5,
-    description: "Developing responsive, interactive frontends with React and Tailwind CSS."
+    description:
+      "Designing and optimizing databases using MongoDB, MSSQL, and PostgreSQL.",
   },
-  { 
-    title: "Backend Development", 
+  {
+    title: "UI/UX Implementation",
     id: 6,
-    description: "Architecting secure APIs and efficient database schemas for your applications."
-  }
+    description:
+      "Translating design concepts into clean, responsive, and user-friendly interfaces.",
+  },
 ];
 
 export const testimonialsData = [
@@ -431,35 +494,36 @@ export const testimonialsData = [
     author: {
       name: "Rushab Kumeriya",
       role: "Founder of Snapnart Studio",
-      image: "/assets/testimonials/rushab-snapnart.jpg"
+      image: "/assets/testimonials/rushab-snapnart.jpg",
     },
-    message: "Great work on our portfolio website! It perfectly showcases our animations. Highly impressed with your creativity and dedication!",
+    message:
+      "Great work on our portfolio website! It perfectly showcases our animations. Highly impressed with your creativity and dedication!",
   },
   {
     author: {
       name: "Rajkumar Choudhary",
       role: "Software Developer",
-      image: "/assets/testimonials/rajkumar-dev.png"
+      image: "/assets/testimonials/rajkumar-dev.png",
     },
-    message: "The integration and responsive design are flawless. Yash delivered exactly what we envisioned, reducing our load times by over 60%.",
+    message:
+      "The integration and responsive design are flawless. Jatin delivered exactly what we envisioned, reducing our load times by over 60%.",
   },
-   {
+  {
     author: {
       name: "Sarah Chen",
       role: "Full Stack Lead",
-      image: "" // Empty image to test fallback
+      image: "", // Empty image to test fallback
     },
-    message: "The codebase is exceptionally clean and well-documented. It's rare to find a developer who balances speed and quality so effectively.",
+    message:
+      "The codebase is exceptionally clean and well-documented. It's rare to find a developer who balances speed and quality so effectively.",
   },
   {
     author: {
       name: "Bhumika Akotkar",
       role: "Web Designer",
-      image: "" // Empty image to test fallback
+      image: "", // Empty image to test fallback
     },
-    message: "Finally, a developer who actually understands design context! The aesthetic choices and fluid animations brought our project to life.",
+    message:
+      "Finally, a developer who actually understands design context! The aesthetic choices and fluid animations brought our project to life.",
   },
-  
-
- 
 ];

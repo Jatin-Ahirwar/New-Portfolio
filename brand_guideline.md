@@ -1,4 +1,4 @@
-# Brand Guideline - Yash Tupkar
+# Brand Guideline - Jatin Ahirwar
 
 This document outlines the design system and brand consistency rules used throughout the portfolio website to achieve the modern, dark-themed, and neon-accented aesthetic.
 
