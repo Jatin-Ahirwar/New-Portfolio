@@ -110,7 +110,10 @@ const SkillsTab = memo(function SkillsTab() {
               decoding="async"
               className={`w-4 h-4 sm:w-6 sm:h-6 object-contain ${skill.filter ? "brightness-0 invert" : ""}`}
               onError={(e) => {
-                if (skill.fallbackSrc && e.currentTarget.dataset.fallback !== "1") {
+                if (
+                  skill.fallbackSrc &&
+                  e.currentTarget.dataset.fallback !== "1"
+                ) {
                   e.currentTarget.dataset.fallback = "1";
                   e.currentTarget.src = skill.fallbackSrc;
                 } else {
@@ -194,7 +197,7 @@ const TabButton = memo(function TabButton({ tab, isActive, onSelect }) {
 const Resume = () => {
   const [activeTab, setActiveTab] = useState("about");
   const [isDesktop, setIsDesktop] = useState(() =>
-    typeof window !== "undefined" ? window.innerWidth >= 1024 : false
+    typeof window !== "undefined" ? window.innerWidth >= 1024 : false,
   );
   const sectionRef = useRef(null);
   const contentContainerRef = useRef(null);
@@ -222,7 +225,7 @@ const Resume = () => {
     const measure = () => {
       overflowRef.current = Math.max(
         0,
-        container.scrollHeight - container.clientHeight
+        container.scrollHeight - container.clientHeight,
       );
     };
     measure();
@@ -252,7 +255,7 @@ const Resume = () => {
           const progress = self.progress;
           const tabIndex = Math.min(
             TABS.length - 1,
-            Math.floor(progress * TABS.length)
+            Math.floor(progress * TABS.length),
           );
           const newTab = TABS[tabIndex].id;
 
@@ -325,7 +328,7 @@ const Resume = () => {
         window.addEventListener("scroll", unlock, { passive: true });
       }
     },
-    [isDesktop]
+    [isDesktop],
   );
 
   const currentIndex = TABS.findIndex((t) => t.id === activeTab);
