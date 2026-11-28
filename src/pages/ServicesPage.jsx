@@ -9,8 +9,8 @@ const ServicesPage = () => {
   useEffect(() => {
     // Re-initialize Intersection Observer for animations
     const appearOptions = {
-      threshold: 0.15,
-      rootMargin: "0px 0px -50px 0px",
+      threshold: 0.01,
+      rootMargin: "0px 0px 0px 0px",
     };
 
     const appearOnScroll = new IntersectionObserver((entries, observer) => {
@@ -172,7 +172,7 @@ const ServicesPage = () => {
 
         {/* Additional Content: Tools & Technologies */}
         <div className="px-[5%] sm:px-[10%] mt-24 max-w-[1400px] mx-auto">
-          <div className="fade-in-scroll opacity-0 translate-y-[30px] transition-all duration-600 ease-out bg-custom-accent/5 border border-custom-accent/10 rounded-[2rem] sm:rounded-[3rem] p-5 sm:p-16 text-center">
+          <div className="fade-in-scroll opacity-0 translate-y-[30px] transition-all duration-600 ease-out bg-custom-accent/5 border border-custom-accent/10 rounded-[2rem] sm:rounded-[3rem] p-5 py-8 sm:p-16 text-center">
             <span className="block text-custom-accent font-heading text-xs font-bold tracking-[4px] uppercase mb-4">
               // TECH STACK
             </span>
@@ -180,7 +180,7 @@ const ServicesPage = () => {
               Tools I <span className="text-custom-accent">Use.</span>
             </h2>
 
-            <div className="grid grid-cols-3 sm:flex sm:flex-wrap sm:justify-center gap-3 sm:gap-8 mt-8">
+            <div className="grid grid-cols-3 sm:flex sm:flex-wrap sm:justify-center gap-3  sm:gap-8 mt-8">
               {resumeData.skills.map((skill, i) => (
                 <div
                   key={i}
@@ -225,6 +225,3 @@ const ServicesPage = () => {
 };
 
 export default ServicesPage;
-
-
-

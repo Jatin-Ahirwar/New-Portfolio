@@ -7,8 +7,8 @@ const AboutPage = () => {
   useEffect(() => {
     // Re-initialize Intersection Observer for animations
     const appearOptions = {
-      threshold: 0.15,
-      rootMargin: "0px 0px -50px 0px",
+      threshold: 0.01,
+      rootMargin: "0px 0px 0px 0px",
     };
 
     const appearOnScroll = new IntersectionObserver((entries, observer) => {
