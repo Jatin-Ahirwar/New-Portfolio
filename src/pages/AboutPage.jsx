@@ -1,7 +1,6 @@
 import React, { useEffect } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import LinkedInPostCard from "../components/LinkedInPostCard";
 import { aboutData, resumeData } from "../data/portfolioData";
 
 const AboutPage = () => {
@@ -34,7 +33,7 @@ const AboutPage = () => {
     <div className="relative min-h-screen overflow-x-hidden font-body text-custom-main">
       <Navbar />
 
-      <main className="pt-[100px] sm:pt-[120px] pb-[60px] sm:pb-[100px] px-[5%] sm:px-[10%]">
+      <main className="pt-[calc(115px+env(safe-area-inset-top))] sm:pt-[120px] pb-[60px] sm:pb-[100px] px-[5%] sm:px-[10%]">
         <div className="max-w-[1400px] mx-auto">
           <div className="mb-[60px] text-center fade-in-scroll opacity-0 translate-y-[30px] transition-all duration-600 ease-out">
             <span className="block text-custom-accent font-heading text-xs font-bold tracking-[4px] uppercase mb-4">
@@ -54,7 +53,7 @@ const AboutPage = () => {
             <div className="lg:col-span-5 fade-in-scroll opacity-0 translate-y-[30px] transition-all duration-600 ease-out">
               <div className="relative w-full aspect-[4/5] sm:aspect-square lg:aspect-[4/5] rounded-2xl overflow-hidden border-2 border-white/10 group">
                 <img
-                  src="/assets/Jatin.jpg"
+                  src="/assets/resume/jatin.jpeg"
                   alt="Jatin Ahirwar"
                   className="w-full h-full object-cover transition-all duration-700 group-hover:scale-105"
                   onError={(e) => {
@@ -98,17 +97,17 @@ const AboutPage = () => {
                 ))}
               </div>
 
-              <div className="flex flex-wrap gap-4 w-full sm:w-auto">
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto">
                 <a
                   href={resumeData.resumeUrl}
                   download
-                  className="flex-1 sm:flex-none text-center px-8 py-3 text-sm font-bold rounded-xl uppercase tracking-widest font-heading cursor-pointer bg-custom-accent text-black border-2 border-custom-accent shadow-accent-glow hover:bg-transparent hover:text-custom-accent hover:shadow-accent-glow-hover transition-all duration-300"
+                  className="w-full sm:w-auto text-center whitespace-nowrap px-6 sm:px-8 py-3.5 sm:py-3 text-sm font-bold rounded-xl uppercase tracking-widest font-heading cursor-pointer bg-custom-accent text-black border-2 border-custom-accent shadow-accent-glow hover:bg-transparent hover:text-custom-accent hover:shadow-accent-glow-hover transition-all duration-300"
                 >
                   Download Resume
                 </a>
                 <a
                   href="mailto:jatinahirwar1089@gmail.com"
-                  className="flex-1 sm:flex-none text-center px-8 py-3 text-sm font-bold rounded-xl uppercase tracking-widest font-heading cursor-pointer bg-transparent text-custom-main border-2 border-white/20 hover:border-custom-accent hover:text-custom-accent transition-all duration-300"
+                  className="w-full sm:w-auto text-center whitespace-nowrap px-6 sm:px-8 py-3.5 sm:py-3 text-sm font-bold rounded-xl uppercase tracking-widest font-heading cursor-pointer bg-transparent text-custom-main border-2 border-white/20 hover:border-custom-accent hover:text-custom-accent transition-all duration-300"
                 >
                   Contact Me
                 </a>
@@ -239,52 +238,6 @@ const AboutPage = () => {
                   </div>
                 ))}
               </div>
-            </div>
-          </div>
-
-          {/* Awards Section */}
-          <div className="mt-[80px] sm:mt-[120px] fade-in-scroll opacity-0 translate-y-[30px] transition-all duration-600 ease-out">
-            <h3 className="font-heading text-xl sm:text-2xl font-bold text-white uppercase mb-8 tracking-tight text-center sm:text-left flex justify-center sm:justify-start items-center gap-3">
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="text-custom-accent"
-              >
-                <circle cx="12" cy="8" r="7"></circle>
-                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
-              </svg>
-              Awards & Recognition<span className="text-custom-accent">.</span>
-            </h3>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {resumeData.awards.map((item, i) => (
-                <div key={i}>
-                  {item.linkedInPost ? (
-                    <LinkedInPostCard award={item} index={i} />
-                  ) : (
-                    <div className="group relative bg-white/3 border border-white/5 rounded-2xl p-6 sm:p-8 transition-all duration-300 hover:border-custom-accent/30 hover:bg-white/5 overflow-hidden">
-                      <div className="absolute -right-10 -top-10 w-32 h-32 bg-custom-accent/10 rounded-full blur-[30px] group-hover:bg-custom-accent/20 transition-colors duration-500"></div>
-                      <span className="inline-block mb-3 text-[0.8rem] font-bold text-custom-accent bg-custom-accent/10 px-3 py-1 rounded-full tracking-wider uppercase">
-                        {item.date}
-                      </span>
-                      <h4 className="font-heading text-[1.3rem] text-custom-main font-bold mb-2 group-hover:text-custom-accent transition-colors">
-                        {item.title}
-                      </h4>
-                      <p className="text-[1rem] text-custom-main/90 font-medium mb-3">
-                        {item.company}
-                      </p>
-                      <p className="text-[0.9rem] text-custom-muted leading-relaxed">
-                        {item.desc}
-                      </p>
-                    </div>
-                  )}
-                </div>
-              ))}
             </div>
           </div>
         </div>
