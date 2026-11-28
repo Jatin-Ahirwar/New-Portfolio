@@ -18,7 +18,7 @@ export const projects = [
     fallback: "https://framerusercontent.com/images/placeholder.png",
     tech: [
       "MERN",
-      "React",  
+      "React",
       "Node.js",
       "MongoDB",
       "Tailwind",
@@ -258,7 +258,6 @@ export const projects = [
   },
 ];
 
-
 export const heroData = {
   firstName: "Jatin",
   lastName: "ahirwar",
@@ -319,7 +318,8 @@ export const aboutData = {
     },
     {
       title: "Frontend",
-      skills: "ReactJS, Next.js, Redux, TailwindCSS, Material UI, Ant Design, HTML5, CSS3",
+      skills:
+        "ReactJS, Next.js, Redux, TailwindCSS, Material UI, Ant Design, HTML5, CSS3",
     },
     {
       title: "Server-Side Technologies",
@@ -331,7 +331,10 @@ export const aboutData = {
       skills:
         "Git, GitHub, Agile (Scrum), Payment Gateway , Socket.io, Postman, Swagger, Azure Boards, Jira, Codex, Cursor, Antigravity",
     },
-    { title: "Cloud & DevOps", skills: "AWS, GCP, Docker, Render, Vercel, CI/CD (basic)" },
+    {
+      title: "Cloud & DevOps",
+      skills: "AWS, GCP, Docker, Render, Vercel, CI/CD (basic)",
+    },
   ],
 };
 
@@ -344,10 +347,10 @@ export const resumeData = {
       { label: "Phone", value: "+91 6261958928" },
       { label: "Email", value: "jatinahirwar1089@gmail.com" },
       { label: "Experience", value: "3+ Years" },
-      { label: "Languages", value: "Hindi, English " },
+      { label: "Languages", value: "English, Hindi" },
     ],
   },
-  experience : [
+  experience: [
     {
       date: "Dec 2025 - Aug 2026",
       title: "Full Stack Developer",
@@ -369,7 +372,7 @@ export const resumeData = {
       highlight: "React.js • Data Visualization",
       desc: "Built interactive BI dashboards with 10+ chart types and optimized rendering performance by 30%.",
     },
-  ],  
+  ],
   education: [
     {
       date: "2020 – 2024",
@@ -489,41 +492,26 @@ export const servicesData = [
   },
 ];
 
-export const testimonialsData = [
+export const engineeringHighlightsData = [
   {
-    author: {
-      name: "Rushab Kumeriya",
-      role: "Founder of Snapnart Studio",
-      image: "/assets/testimonials/rushab-snapnart.jpg",
-    },
-    message:
-      "Great work on our portfolio website! It perfectly showcases our animations. Highly impressed with your creativity and dedication!",
+    icon: "users",
+    metric: "5,000+ Active Learners",
+    context: "Pratham Softcon • Littera LMS",
+    summary:
+      "Developed the Littera Learning Management System with course management, adaptive video playback, and real-time progress tracking.",
   },
   {
-    author: {
-      name: "Rajkumar Choudhary",
-      role: "Software Developer",
-      image: "/assets/testimonials/rajkumar-dev.png",
-    },
-    message:
-      "The integration and responsive design are flawless. Jatin delivered exactly what we envisioned, reducing our load times by over 60%.",
+    icon: "database",
+    metric: "1,500+ Student Records",
+    context: "Raj Group • ERP & LMS",
+    summary:
+      "Architected a full-stack ERP & LMS platform using React, Node.js, and PostgreSQL with secure role-based access control.",
   },
   {
-    author: {
-      name: "Sarah Chen",
-      role: "Full Stack Lead",
-      image: "", // Empty image to test fallback
-    },
-    message:
-      "The codebase is exceptionally clean and well-documented. It's rare to find a developer who balances speed and quality so effectively.",
-  },
-  {
-    author: {
-      name: "Bhumika Akotkar",
-      role: "Web Designer",
-      image: "", // Empty image to test fallback
-    },
-    message:
-      "Finally, a developer who actually understands design context! The aesthetic choices and fluid animations brought our project to life.",
+    icon: "layers",
+    metric: "End-to-End Cloud Stack",
+    context: "MERN • Next.js • AWS & Docker",
+    summary:
+      "Delivering production-grade REST APIs, JWT/OAuth security, Socket.IO real-time features, and containerized cloud deployments.",
   },
 ];

@@ -34,7 +34,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative isolate flex min-h-screen flex-col justify-center px-[5%] sm:px-[8%] md:px-[5%] pt-[15vh] pb-[10vh] overflow-hidden"
+      className="relative isolate flex min-h-0 md:min-h-screen flex-col justify-start md:justify-center px-[5%] sm:px-[8%] md:px-[5%] pt-[calc(115px+env(safe-area-inset-top))] md:pt-[15vh] pb-[60px] md:pb-[10vh] overflow-hidden"
     >
       {/* <div className="absolute inset-0 z-0 pointer-events-none opacity-50">
         <Aurora

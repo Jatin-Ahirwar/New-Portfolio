@@ -35,8 +35,8 @@ const ProjectsPage = () => {
       
       <Navbar />
       
-      <main className="pt-[20px]">
-        <section className="px-[5%] sm:px-[10%] py-[60px] sm:py-[100px]">
+      <main className="pt-[calc(115px+env(safe-area-inset-top))] md:pt-[15vh]">
+        <section className="px-[5%] sm:px-[10%] pb-[60px] sm:pb-[100px] pt-0">
           <div className="max-w-[1300px] mx-auto">
             <div className="mb-[60px] text-center fade-in-scroll opacity-0 translate-y-[30px] transition-all duration-600 ease-out">
               <span className="block text-custom-accent font-heading text-xs font-bold tracking-[4px] uppercase mb-4">// PORTFOLIO</span>
