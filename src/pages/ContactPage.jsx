@@ -52,7 +52,7 @@ const ContactPage = () => {
     <div className="relative min-h-screen overflow-x-hidden font-body text-custom-main">
       <Navbar />
       
-      <main className="pt-[20px] sm:pt-[20px] pb-[60px] sm:pb-[100px]">
+      <main className="pt-[calc(55px+env(safe-area-inset-top))] md:pt-[calc(15vh-100px)] pb-[60px] sm:pb-[100px]">
         {/* Contact Section Component */}
         <Contact />
 

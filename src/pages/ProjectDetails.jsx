@@ -34,7 +34,7 @@ const ProjectDetails = () => {
         <div className="relative min-h-screen text-custom-main font-body overflow-x-hidden">
             <Navbar />
 
-            <main className="pt-24 sm:pt-[120px] pb-16 sm:pb-[100px] px-4 sm:px-[10%]">
+            <main className="pt-[calc(115px+env(safe-area-inset-top))] md:pt-[15vh] pb-16 sm:pb-[100px] px-4 sm:px-[10%]">
                 <div className="max-w-[1200px] mx-auto">
                     {/* Back Button */}
                     <button
